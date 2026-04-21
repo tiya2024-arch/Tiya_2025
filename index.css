@@ -1,0 +1,98 @@
+/* Question: Build a Dynamic Product Card UI
+You are given an API (https://dummyjson.com/products)
+Objective
+Create a beautiful, responsive product card layout using HTML, CSS, and JavaScript,
+Fetch the API and render important product data dynamically as shown in the image.
+Requirements
+For each product, create a card UI that includes:
+• Product Thumbnail/Image
+• BRAND NAME
+• Product Category
+• Product Price
+• Product Rating
+Styling (CSS) •
+Cards should be:
+• Responsive
+• Have border-radius
+• Hover effect (scale or shadow increase)
+• Display cards in a Flex layout
+Test Cases: 1. Ensure products are fetched and displayed
+2. It should have border radius, and card should be flexing layout
+3. Required Fields Present in Each Card */
+
+body {
+  margin: 0;
+  font-family:sans-serif;
+  background: white;
+  color: black;
+}
+.container {
+  width: 1000px;
+  padding: 20px;
+  margin: 0 auto;
+}
+h1 {
+  margin-bottom: 18px;
+  font-size: 28px;
+}
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.card {
+  flex: 240px;
+  background: white;
+  border-radius: 16px;
+  border: 1px solid black;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+  box-shadow: 32px
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 14px;
+}
+
+.card-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.card-category,
+.card-brand,
+.card-price,
+.card-rating {
+  margin: 8px 0 0;
+  color: blue;
+  font-size: 14px;
+}
+.card-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.price {
+  font-weight: bold;
+  color:black;
+}
+
+.rating {
+  color: green;
+}
+
+.status {
+  margin-top: 18px;
+  color: grey;
+}
